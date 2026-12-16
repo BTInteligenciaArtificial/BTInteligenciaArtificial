@@ -2,7 +2,9 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:660E13,100:2D58C4&height=210§ion=header&text=Técnico%20en%20Inteligencia%20Artificial&fontSize=36&fontColor=ffffff&fontAlignY=38&desc=EIAO%20%E2%80%A2%20Universidad%20Aut%C3%B3noma%20de%20Nuevo%20Le%C3%B3n&descAlignY=58&descSize=18" alt="Banner Técnico en Inteligencia Artificial EIAO" />
 </p>
-
+<p align="center">
+  <img src="assets/logo_IA.png" alt="Logo Técnico en Inteligencia Artificial" width="180" />
+</p>
 <!-- Badges institucionales con los colores exactos del logo -->
 <p align="center">
   <img src="https://img.shields.io/badge/Instituci%C3%B3n-EIAO_%7C_UANL-660E13?style=for-the-badge" alt="EIAO UANL" />
